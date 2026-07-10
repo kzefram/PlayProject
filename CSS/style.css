@@ -1,0 +1,79 @@
+/* Sets up the background image and full screen size */
+.hero-section {
+  width: 100vw;
+  height: 100vh;
+  background-image: url('../assets/mansi-telharkar-4hnI1xdvxKo-unsplash.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-section2 {
+  width: 100vw;
+  height: 50vh; /* Changed from 100vh */
+  background-image: url('../assets/trnava-university-BEEyeib-am8-unsplash.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-section3 {
+  width: 100vw;
+  height: 50vh; /* Changed from 100vh */
+  background-image: url('../assets/janko-ferlic-sfL_QOnmy00-unsplash.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-section4 {
+  width: 100vw;
+  height: 50vh; /* Changed from 100vh */
+  background-image: url('../assets/jessica-ruscello-OQSCtabGkSY-unsplash.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+}
+
+/* Creates the semi-transparent layer over the image */
+.hero-overlay {
+  top: 0;
+  left: 0;
+  background-color: #ffffff; /* White overlay. Change to #000000 for a black overlay */
+  opacity: 0.6; /* 0.1 is very light, 0.9 is very solid */
+  z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 6rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+/* Gives the brand name a teal accent color */
+.library-brand {
+  color: #2dd4bf;
+  letter-spacing: 1px;
+}
+
+/* Smooth transition for the link hover effect */
+.footer-link {
+  transition: color 0.3s ease;
+}
+
+/* Changes the link to teal when hovered over */
+.footer-link:hover {
+  color: #2dd4bf !important;
+}

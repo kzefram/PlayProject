@@ -3,12 +3,6 @@
 ![GitHub Copilot](https://img.shields.io/badge/github_copilot-8957E5?style=for-the-badge&logo=github-copilot&logoColor=white)
 ![Google Chrome](https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![Github Pages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
@@ -23,7 +17,6 @@
 ![GoogleDocs](https://img.shields.io/badge/Google%20Docs-4285F4?style=for-the-badge&logo=google-docs&logoColor=white)
 ![Terminal](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=GNU%20Bash&logoColor=white)
 ![Laptop](https://img.shields.io/badge/dell%20laptop-007DB8?style=for-the-badge&logo=dell&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 
 ## Contents
 
@@ -44,26 +37,7 @@ Track your library inventory and lending. Also includes as much information abou
 
 This project will continue to grow — here are the next areas I plan to add and improve:
 
-- Other activities
-
-  - Expand beyond basic inventory to support activity-specific packing lists and templates (day hikes, overnight/backpacking, winter trips, alpine, bikepacking).
-  - Add trip planning and logging so you can attach a specific gear list to a trip, record notes, and track what you actually brought vs. packed.
-
-- Resources
-
-  - Curated links and in-app resources: repair/how-to guides, ultralight tips, manufacturer spec pages, and packing strategies.
-  - Integrations with public gear databases or community-sourced reviews so items can carry richer metadata (images, dimensions, recommended use).
-
-- Gear lists
-
-  - Allow multiple named gear lists (base kit, bike kit, winter kit) with easy copy/merge between lists.
-  - Export/import lists as JSON or CSV and add printable packing checklists.
-  - Create shareable presets you can publish or import from other users.
-
-- Connecting the database for signin and saving items
-  - Move from localStorage to per-user persistence: implement sign-up / sign-in with a backend (MongoDB) so each user can save and sync their gear and wishlists across devices.
-  - API plan: secure endpoints for auth (email/password), and CRUD endpoints for gear and lists. Use JWT or http-only cookies for session management and protect routes on the server.
-  - Sync model: on sign-in, merge local items with server-side data, provide conflict resolution UI for duplicates, and support offline edits with a simple sync queue.
+- 
 
 If there's a particular feature above you want prioritized (for example, sharing lists or offline sync), tell me and I can scope the work and add implementation tasks.
 
